@@ -1,0 +1,250 @@
+/* add global reset and base font */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff;
+  color: #333;
+}
+
+/* header */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #333;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  gap: 12px;
+}
+
+/* use auto width and padding instead of fixed width */
+h1 {
+  color: #f0f0f0;
+  font-family: inherit;
+  background-color: #3d423e;
+  border-radius: 10px;
+  padding: 8px 14px;
+  text-align: center;
+  margin: 0;
+}
+
+/* nav list */
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 0;
+}
+
+ul li {
+  border-right: 1px solid #bbbbbb;
+}
+
+ul li:last-child {
+  border-right: none;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  padding: 12px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover,
+ul li a:focus,
+ul li a:active {
+  background-color: #111111;
+  outline: none;
+}
+
+ul li a.active {
+  background-color: #4CAF50;
+}
+
+/* #home section */
+#home {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 84vh;
+  padding: 0 10%;
+  background: #443838;
+}
+
+.text {
+  flex: 1;
+  max-width: 900px;
+}
+
+.text h2 {
+  font-size: 36px;
+  color: #ece9e9;
+  margin-top: 0;
+}
+.text p {
+  font-size: 18px;
+  color: #bdb6b6;
+  line-height: 1.6;
+}
+
+/* highlight class instead of inline style */
+.highlight {
+  color: rgb(243, 207, 46);
+  font-size: 25px;
+  font-weight: 600;
+}
+
+/* button styling and focus state */
+.text button,
+.button-primary {
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.text button:hover,
+.button-primary:hover {
+  background-color: #285e2b;
+}
+
+.text button:focus,
+.button-primary:focus,
+a:focus {
+  outline: 3px solid rgba(66, 153, 225, 0.6); /* visible focus for keyboard users */
+  outline-offset: 2px;
+}
+
+.image{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+.image img{
+    max-width: 300px;
+    border-radius: 50%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background: #ffb400;
+    padding: 10px;
+    object-fit: cover;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  padding: 80px 10%;
+  scroll-margin-top: 90px;
+}
+
+section h2 {
+  margin-top: 0;
+  font-size: 32px;
+  color: #f0f0f0;
+}
+
+section p,
+section ul {
+  max-width: 780px;
+  color: #dcdcdc;
+  line-height: 1.7;
+}
+
+#about {
+  background: #3d3939;
+}
+
+#skills {
+  background: #373f4c;
+}
+
+#education {
+  background: #28323f;
+}
+
+#contact {
+  background: #1e2a36;
+}
+
+.about,
+.skills,
+.education,
+.contact {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.contact p {
+  margin: 0 0 1rem;
+  color: #dcdcdc;
+}
+
+.contact ul {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+}
+
+.contact li {
+  margin-bottom: 0.75rem;
+}
+
+.contact a {
+  color: #8bd4ff;
+  text-decoration: none;
+}
+
+.contact a:hover,
+.contact a:focus {
+  text-decoration: underline;
+}
+
+.skills ul,
+.education ul {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+}
+
+.skills li,
+.education li {
+  margin-bottom: 0.75rem;
+}
+
+
+/* responsive tweaks */
+@media (max-width: 640px) {
+  header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  #home {
+    padding: 20px;
+    height: auto;
+  }
+
+  .text h2 {
+    font-size: 28px;
+  }
+}
